@@ -6,7 +6,7 @@ It features a modern glass-style form with gradient background circles.
 ---
 
 ## 📸 Preview
-![Preview](Login_Page/images/preview.jpg)
+![Preview](Login_Page/images/preview.png)
 
 ---
 
