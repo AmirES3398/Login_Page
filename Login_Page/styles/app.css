@@ -1,120 +1,105 @@
-body {
-    background-color: #080710;
-    font-family: "Poppins", sans-serif;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
+html {
+    box-sizing: border-box;
+}
+
+*,
+*::after,
+*::before {
+    box-sizing: inherit;
     margin: 0;
 }
 
-/* والد فرم و دایره‌ها */
-.form-wrapper {
-    position: relative;
-    width: 30vw;
-    /* فرم حالا با viewport مقیاس می‌گیرد */
-    height: 50vh;
-    min-width: 320px;
-    /* حداقل اندازه برای جلوگیری از خیلی کوچک شدن */
-    min-height: 380px;
-    max-width: 450px;
-    /* حداکثر اندازه برای جلوگیری از خیلی بزرگ شدن */
-    max-height: 600px;
-    transition: all 0.3s ease;
-    /* برای نرم‌تر تغییر کردن هنگام resize */
+body {
+    font-family: "Poppins";
+    background-color: #080710;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
 }
 
-/* فرم اصلی */
-.login_form {
+input,
+button {
+    font-family: inherit;
+    border: none;
+    outline: none;
+}
+
+.wrapper {
+    width: 400px;
+    height: 500px;
+    position: relative;
+}
+
+.shape {
+    border-radius: 100%;
+    width: 150px;
+    height: 150px;
+}
+
+.shape--one {
+    background: linear-gradient(135deg, #64B5F6, #0D47A1);
+    z-index: -1;
+    position: absolute;
+    left: -60px;
+    top: -60px;
+}
+
+.shape--two {
+    background: linear-gradient(315deg, #FFCC80, #E65100);
+    z-index: -1;
+    position: absolute;
+    right: -60px;
+    bottom: -60px;
+}
+
+.form {
     width: 100%;
     height: 100%;
-    padding: 3vh 2vw;
-    /* padding هم متناسب با viewport */
-    border-radius: 1vw;
     background-color: rgba(225, 225, 225, 0.13);
-    border: 0.2vw solid rgba(225, 225, 225, 0.13);
+    color: #fff;
+    padding: 50px 35px 35px 35px;
+    border: 2px solid rgba(225, 225, 225, 0.13);
+    border-radius: 10px;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
     backdrop-filter: blur(10px);
-    box-shadow: 0 0 2vw rgba(0, 0, 0, 0.3);
-    position: relative;
-    z-index: 2;
-    transition: all 0.3s ease;
-    /* برای تغییر نرم هنگام resize */
 }
 
-/* دایره‌ها */
-.circle1,
-.circle2 {
-    position: absolute;
-    width: 12vw;
-    height: 12vw;
-    border-radius: 50%;
-    z-index: 1;
-    opacity: 0.9;
-    transition: all 0.3s ease;
-}
-
-/* دایره آبی بالا چپ بیرون فرم */
-.circle1 {
-    top: -6vw;
-    left: -5vw;
-    background: linear-gradient(135deg, #0D47A1, #42A5F5);
-}
-
-/* دایره نارنجی پایین راست بیرون فرم */
-.circle2 {
-    bottom: -10vw;
-    right: -10vw;
-    background: linear-gradient(315deg, #FF6F00, #FFCA28);
-}
-
-/* تیتر */
-.form_head {
-    font-size: 2vw;
+.form_title {
+    font-size: 32px;
     text-align: center;
-    color: #fff;
-    margin-top: 0px;
-    z-index: 2;
-    position: relative;
+    margin-bottom: 30px;
 }
 
-/* برچسب و ورودی‌ها */
-.username,
-.password {
-    display: flex;
-    flex-direction: column;
-    color: #fff;
-    margin-bottom: 5vh;
-    z-index: 2;
-    position: relative;
+.form_input-wrapper {
+    margin-bottom: 26px;
 }
 
-.username_label,
-.password_label {
-    font-size: 1vw;
-    margin-bottom: 1vh;
+.font_label {
+    font-size: 16px;
 }
 
-.username_input,
-.password_input {
+.form_input {
+    font-size: 14px;
+    font-weight: 300;
+    display: block;
+    height: 50px;
     background-color: rgba(225, 225, 225, 0.07);
-    font-size: 1vw;
-    height: 6vh;
-    padding: 0 1vw;
-    border: none;
-    border-radius: 0.6vw;
+    padding: 0 10px;
+    width: 100%;
+    margin-top: 8px;
     color: #fff;
 }
 
-/* دکمه ورود */
-.login_button {
-    font-size: 1.2vw;
+.form_input::placeholder {
+    color: #e5e5e5;
+}
+
+.form_submit-btn {
     width: 100%;
-    cursor: pointer;
-    padding: 1.5vh 0;
-    border: none;
-    border-radius: 0.6vw;
-    background-color: #fff;
-    color: #000;
-    z-index: 2;
-    position: relative;
+    height: 50px;
+    text-align: center;
+    font-size: 18px;
+    margin-top: 60px;
 }
